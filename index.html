@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | Product preview card component</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution { font-size: 11px; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+  
+    .container{
+      display: block;
+      width: 50%;
+margin: auto;
+border-radius: 3%;
+margin-top: 150px;
+margin-right: 250px;
+    } 
+    .wrapper{
+      display: block;
+background: whitesmoke;
+width: 20%;
+height: 405px;
+position: fixed;
+left: 51%;
+margin: -405px auto;
+text-align: center;
+    } 
+    button{
+      width: 70%;
+      height: 30px;
+      background: rgb(0, 128, 85);
+      border-radius: 10px;
+      text-decoration: none;
+      color: white;
+    }
+    .content{
+      text-align: center;
+      margin:auto;
+      font-size: medium;
+      width: 70%;
+    }
+    .done{
+      text-align: center;
+      margin: auto;
+      width: 70%;
+      padding-bottom: 8px;
+    }
+    .coded{
+      text-decoration: line-through;
+      margin-top: -50px;
+      margin-left: 160px;
+    }
+    .team{
+      color: rgb(0, 128, 85);
+      margin-right: 50px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+<img src="./images/image-product-desktop.jpg" alt="" height="400">
+  </div>
+  <div class="wrapper">
+<p>Perfume</p>
+
+  <h1 class="done">Gabrielle Essence Eau De Parfum</h1>
+
+  <p class="content">A floral, solar and voluptuous interpretation composed by Olivier Polge, 
+  Perfumer-Creator for the House of CHANEL.</p>
+
+<h1 class="team"> $149.99</h1>
+<p class="coded">  $169.99</p>
+
+ <button><img src="./images/icon-cart.svg" alt="">Add to Cart</button>
+  </div>
+  <div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
+    Coded by <a href="#">Samson</a>.
+  </div>
+</body>
+</html>
